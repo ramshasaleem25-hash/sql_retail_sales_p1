@@ -19,7 +19,7 @@ SELECT * FROM retail_sales;
 
 TRUNCATE TABLE retail_sales;
 
-LOAD DATA LOCAL INFILE '/home/huzaifa/ram-projects/project1/sql_course/SQL - Retail Sales Analysis_utf .csv' INTO
+LOAD DATA LOCAL INFILE '/path/to/your_file.csv' INTO
 TABLE retail_sales FIELDS TERMINATED BY ',' ENCLOSED BY '"' LINES TERMINATED BY '\n' IGNORE 1 ROWS (
     transactions_id,
     sale_date,
